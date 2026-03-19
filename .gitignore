@@ -1,0 +1,10 @@
+# --- KiCad Specific ---
+*.kicad_prl
+*.kicad_sch-bak
+*.kicad_pcb-bak
+*.bck
+fp-info-cache
+_autosave-*
+*.tmp
+*.bak
+*-bak
